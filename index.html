@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>QR Code Generator</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="container">
+    <h1>QR Code Generator</h1>
+
+    <section class="card">
+      <label for="text">Enter a URL or Text</label>
+      <input id="text" type="text" placeholder="https://example.com or any text" />
+
+      <div class="buttons">
+        <button id="generate">Generate QR</button>
+        <button id="download">Download</button>
+        <button id="clear">Clear</button>
+      </div>
+
+      <div class="preview">
+        <div id="qrcode"></div>
+      </div>
+    </section>
+  </main>
+
+  <! -- Load the QRCode.js library -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+
+  <!--  Load your script file -->
+  <script src="script.js"></script>
+  <div class="signature">Vikas Yadav</div>
+</body>
+</html>
